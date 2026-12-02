@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+client/node_modules/
+client/dist/
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos brutos do OpenDataSUS (NUNCA versionar!)
+raw/
+data/raw/
+*.csv
+*.parquet
+*.zip
+*.gz
+
+# Logs e ambiente
+.env
+*.log
+.DS_Store
+Thumbs.db
+public/assets/aistudio/

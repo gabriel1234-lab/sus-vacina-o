@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Calendário Nacional de Vacinação - Caderneta Viva",
+  "description": "Esquema do arquivo data/calendario.json montado exclusivamente a partir do texto oficial do Ministério da Saúde.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["vacina", "idade_meses_inicio", "doses", "observação"],
+    "properties": {
+      "vacina": {
+        "type": "string",
+        "description": "Nome oficial da vacina conforme o Ministério da Saúde"
+      },
+      "idade_meses_inicio": {
+        "type": "number",
+        "minimum": 0,
+        "description": "Idade recomendada em meses (0 = ao nascer, 12 = 1 ano, 15 = 1 ano e 3 meses, 120 = 10 anos, etc.)"
+      },
+      "doses": {
+        "type": "string",
+        "description": "Descrição da dose ou esquema (ex.: Dose única, 1ª dose, Reforço)"
+      },
+      "observação": {
+        "type": "string",
+        "description": "Observações e orientações oficiais do Ministério da Saúde"
+      }
+    }
+  }
+}

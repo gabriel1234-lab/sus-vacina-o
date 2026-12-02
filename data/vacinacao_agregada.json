@@ -1,0 +1,7486 @@
+{
+  "uf": "RJ",
+  "ano": 2022,
+  "gerado_em": "2026-12-02T03:19:00+00:00",
+  "fonte": "DataSUS / TabNet PNI (bd_pni/dpnibr.def — Doses Aplicadas 2022 por faixa-etária alvo, UF RJ)",
+  "linhas_processadas": 1068,
+  "doses_agregadas": 1124055,
+  "registros": [
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1884
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 138
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 966
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 124
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 609
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 241
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 705
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1806
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 954
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 190
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 311
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 2169
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 443
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 64
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 66
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 5500
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 179
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 85
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 74
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 240
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 111
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 218
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 72
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 5225
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 90
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 459
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 207
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 2097
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1740
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 58
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 199
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1152
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 292
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 629
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 59
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1617
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 90
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 2549
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 406
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 2042
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 109
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1902
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 446
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 364
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 153
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 138
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 4059
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 62
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1552
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1045
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 399
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 470
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 728
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 303
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 3220
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 191
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 356
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 195
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 224
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 72
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1418
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 296
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1724
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 552
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 187
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 51
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1674
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 73035
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 210
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 62
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 349
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 215
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 183
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 4127
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 318
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1759
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 89
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 315
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1533
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 32
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 83
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 965
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 789
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 205
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 120
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 324
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1269
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 72
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1136
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 796
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "BCG",
+      "dose": "Revacinacao",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 168
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 867
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "BCG",
+      "dose": "Dose única",
+      "doses_aplicadas": 1977
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1279
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1337
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1189
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 151
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 138
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 126
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1097
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1080
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 845
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 157
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 169
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 147
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 560
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 485
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 442
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 288
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 247
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 240
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 829
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 764
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 648
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1695
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1645
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1532
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2035
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 57
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1715
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 17
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1330
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 232
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 237
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 242
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 427
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 7
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 328
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 295
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2276
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2238
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 7
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1884
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 578
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 576
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 497
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 74
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 74
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 70
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 92
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 88
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 104
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 96
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 92
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 116
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 5025
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 19
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 4689
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 3994
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 189
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 197
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 187
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 146
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 141
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 159
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 106
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 90
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 83
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 393
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 388
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 347
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 203
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 195
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 167
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 97
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 82
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 85
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 87
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 5279
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 24
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 5173
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 14
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 4691
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 123
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 113
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 115
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 518
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 508
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 454
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 303
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 306
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 285
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2536
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2416
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2104
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1566
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1445
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1237
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 143
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 173
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 183
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 233
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 210
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 211
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1296
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1154
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1172
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 227
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 234
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 184
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 973
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 12
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 857
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 688
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 60
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 58
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 54
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2228
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2190
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1886
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 103
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 90
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 71
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2863
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2861
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2564
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 446
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 424
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 332
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2078
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1778
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1621
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 154
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 149
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 140
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1956
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1888
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1660
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 242
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 230
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 206
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 332
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 323
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 296
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 156
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 124
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 135
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 238
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 219
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 181
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 3377
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 3324
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2962
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1448
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1326
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1192
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2672
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2778
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2498
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 323
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 334
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 305
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 502
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 495
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 432
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 541
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 478
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 396
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 347
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 346
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 305
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2725
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2672
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2389
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 233
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 253
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 250
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 361
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 355
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 339
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 204
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 226
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 206
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 214
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 210
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 189
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 111
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 98
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 90
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1421
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1315
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1141
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 301
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 317
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 301
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1256
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1241
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1102
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 559
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 566
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 480
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 197
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 198
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 199
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 62
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 66
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 71
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1226
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 959
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 825
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 58774
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 475
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 49079
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 247
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 47003
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 66
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 70
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 80
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 369
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 357
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 286
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 508
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 536
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 427
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 282
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 290
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 256
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 4637
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 20
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 3976
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2816
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 483
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 503
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 432
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2993
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2791
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2439
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 99
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 108
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 98
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 292
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 302
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 291
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1068
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1002
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 868
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 51
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 48
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 49
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 183
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 183
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 148
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 835
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 826
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 703
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 834
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 801
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 629
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 266
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 252
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 222
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 111
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 110
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 100
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 299
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 311
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 267
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1275
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1279
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1131
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 66
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 52
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 94
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 859
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "PENTA",
+      "dose": "1º reforço",
+      "doses_aplicadas": 10
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 782
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "PENTA",
+      "dose": "2º reforço",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 636
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 690
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 648
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 579
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 177
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 151
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 131
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 410
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 423
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 407
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "PENTA",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2130
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "PENTA",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2131
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "PENTA",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1950
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1302
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1375
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1204
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 155
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 133
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 126
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1113
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1092
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 824
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 172
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 166
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 157
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 560
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 494
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 450
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 272
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 222
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 232
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 811
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 772
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 658
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1694
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1649
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1530
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2096
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1725
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1275
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 230
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 237
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 244
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 433
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 341
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 296
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2294
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2260
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1947
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 580
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 572
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 500
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 73
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 77
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 74
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 107
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 96
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 89
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 116
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 5035
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 4745
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 4009
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 192
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 200
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 185
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 144
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 144
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 159
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 108
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 85
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 85
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 385
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 402
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 343
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 194
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 186
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 161
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 102
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 92
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 82
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 87
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 85
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 5196
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 5142
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 4657
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 123
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 113
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 113
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 510
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 526
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 468
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 301
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 305
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 285
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2531
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "VIP",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2419
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2107
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1560
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1438
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1245
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 140
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 175
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 184
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 239
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 222
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 216
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1303
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1148
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1173
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 238
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 231
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 190
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1003
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 882
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 713
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 61
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 58
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 53
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2248
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2246
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1967
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 99
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 88
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 71
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2855
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "VIP",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2882
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2623
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 438
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 426
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 333
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2076
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "VIP",
+      "dose": "1º reforço",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1779
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1663
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 157
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 148
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 137
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1961
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1910
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1674
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 242
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 233
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 209
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 333
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 329
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 290
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 157
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 130
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 131
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 247
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 224
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 178
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 3406
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 3354
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2988
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1469
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1334
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1183
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2654
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2820
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2455
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 328
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 336
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 301
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 501
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "VIP",
+      "dose": "1º reforço",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 494
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "VIP",
+      "dose": "2º reforço",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 430
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 529
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 485
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 377
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 340
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 348
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 314
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2733
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2687
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2381
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 234
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 250
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 250
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 363
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 356
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 338
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 204
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 226
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 208
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 214
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 210
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 195
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 110
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 100
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 89
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1419
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1324
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1158
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 301
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 314
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 305
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1250
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1241
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1111
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 562
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 584
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 498
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 198
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 202
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 205
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 63
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 65
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 71
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1249
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 979
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 818
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 59953
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "VIP",
+      "dose": "1º reforço",
+      "doses_aplicadas": 691
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 49723
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "VIP",
+      "dose": "2º reforço",
+      "doses_aplicadas": 334
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 47510
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 65
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 73
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 85
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 375
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 365
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 296
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 499
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 519
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 384
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 285
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 284
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 271
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 4681
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 4160
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 3568
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 486
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 487
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 438
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2998
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "VIP",
+      "dose": "1º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2825
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "VIP",
+      "dose": "2º reforço",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 2442
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 103
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 108
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 97
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 293
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 297
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 296
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1078
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1048
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 884
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 52
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 50
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 50
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 185
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 182
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 145
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 848
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 815
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 716
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 835
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 797
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 640
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 270
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 259
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 225
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 114
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 111
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 102
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 301
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 313
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 269
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1309
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1306
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1207
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 66
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 52
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 88
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 866
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 794
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 656
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 694
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 651
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 572
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 174
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 151
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 130
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 413
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 426
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 404
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "VIP",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2143
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "VIP",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2131
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "VIP",
+      "dose": "3ª dose",
+      "doses_aplicadas": 1948
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 133
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 87
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1268
+    },
+    {
+      "municipio_ibge": "3300100",
+      "municipio_nome": "Angra dos Reis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 943
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 8
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 123
+    },
+    {
+      "municipio_ibge": "3300159",
+      "municipio_nome": "Aperibé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 70
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 974
+    },
+    {
+      "municipio_ibge": "3300209",
+      "municipio_nome": "Araruama",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 579
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 124
+    },
+    {
+      "municipio_ibge": "3300225",
+      "municipio_nome": "Areal",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 166
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 41
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 40
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 422
+    },
+    {
+      "municipio_ibge": "3300233",
+      "municipio_nome": "Armação dos Búzios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 64
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 7
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 229
+    },
+    {
+      "municipio_ibge": "3300258",
+      "municipio_nome": "Arraial do Cabo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 201
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 64
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 62
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 730
+    },
+    {
+      "municipio_ibge": "3300308",
+      "municipio_nome": "Barra do Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 538
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 134
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 120
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1446
+    },
+    {
+      "municipio_ibge": "3300407",
+      "municipio_nome": "Barra Mansa",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 804
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 45
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 10
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1605
+    },
+    {
+      "municipio_ibge": "3300456",
+      "municipio_nome": "Belford Roxo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1044
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 81
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 7
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 254
+    },
+    {
+      "municipio_ibge": "3300506",
+      "municipio_nome": "Bom Jardim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 23
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 315
+    },
+    {
+      "municipio_ibge": "3300605",
+      "municipio_nome": "Bom Jesus do Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 174
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 92
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 18
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2306
+    },
+    {
+      "municipio_ibge": "3300704",
+      "municipio_nome": "Cabo Frio",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1401
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 21
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 481
+    },
+    {
+      "municipio_ibge": "3300803",
+      "municipio_nome": "Cachoeiras de Macacu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 140
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 14
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 78
+    },
+    {
+      "municipio_ibge": "3300902",
+      "municipio_nome": "Cambuci",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 32
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 25
+    },
+    {
+      "municipio_ibge": "3300936",
+      "municipio_nome": "Carapebus",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 21
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 113
+    },
+    {
+      "municipio_ibge": "3300951",
+      "municipio_nome": "Comendador Levy Gasparian",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 64
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 179
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 74
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 5097
+    },
+    {
+      "municipio_ibge": "3301009",
+      "municipio_nome": "Campos dos Goytacazes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2900
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 35
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 9
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 221
+    },
+    {
+      "municipio_ibge": "3301108",
+      "municipio_nome": "Cantagalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 130
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 152
+    },
+    {
+      "municipio_ibge": "3301157",
+      "municipio_nome": "Cardoso Moreira",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 76
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3301207",
+      "municipio_nome": "Carmo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 46
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 9
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 100
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 353
+    },
+    {
+      "municipio_ibge": "3301306",
+      "municipio_nome": "Casimiro de Abreu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 260
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 10
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 176
+    },
+    {
+      "municipio_ibge": "3301405",
+      "municipio_nome": "Conceição de Macabu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 106
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 9
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 103
+    },
+    {
+      "municipio_ibge": "3301504",
+      "municipio_nome": "Cordeiro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 73
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 45
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 75
+    },
+    {
+      "municipio_ibge": "3301603",
+      "municipio_nome": "Duas Barras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 76
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 211
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 147
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 5304
+    },
+    {
+      "municipio_ibge": "3301702",
+      "municipio_nome": "Duque de Caxias",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 3497
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 24
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 22
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 117
+    },
+    {
+      "municipio_ibge": "3301801",
+      "municipio_nome": "Engenheiro Paulo de Frontin",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 64
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 53
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 477
+    },
+    {
+      "municipio_ibge": "3301850",
+      "municipio_nome": "Guapimirim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 386
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 48
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 14
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 285
+    },
+    {
+      "municipio_ibge": "3301876",
+      "municipio_nome": "Iguaba Grande",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 19
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 573
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 79
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2047
+    },
+    {
+      "municipio_ibge": "3301900",
+      "municipio_nome": "Itaboraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 927
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 86
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 12
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1478
+    },
+    {
+      "municipio_ibge": "3302007",
+      "municipio_nome": "Itaguaí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 498
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 48
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 197
+    },
+    {
+      "municipio_ibge": "3302056",
+      "municipio_nome": "Italva",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 55
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 26
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 205
+    },
+    {
+      "municipio_ibge": "3302106",
+      "municipio_nome": "Itaocara",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 168
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 40
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 58
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 910
+    },
+    {
+      "municipio_ibge": "3302205",
+      "municipio_nome": "Itaperuna",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 800
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 194
+    },
+    {
+      "municipio_ibge": "3302254",
+      "municipio_nome": "Itatiaia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 147
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 187
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 901
+    },
+    {
+      "municipio_ibge": "3302270",
+      "municipio_nome": "Japeri",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 510
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 87
+    },
+    {
+      "municipio_ibge": "3302304",
+      "municipio_nome": "Laje do Muriaé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 45
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 261
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 187
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2113
+    },
+    {
+      "municipio_ibge": "3302403",
+      "municipio_nome": "Macaé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 887
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 95
+    },
+    {
+      "municipio_ibge": "3302452",
+      "municipio_nome": "Macuco",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 54
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 442
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 224
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 3121
+    },
+    {
+      "municipio_ibge": "3302502",
+      "municipio_nome": "Magé",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 847
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 9
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 512
+    },
+    {
+      "municipio_ibge": "3302601",
+      "municipio_nome": "Mangaratiba",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 234
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1858
+    },
+    {
+      "municipio_ibge": "3302700",
+      "municipio_nome": "Maricá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 954
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 27
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 149
+    },
+    {
+      "municipio_ibge": "3302809",
+      "municipio_nome": "Mendes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 96
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 96
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1888
+    },
+    {
+      "municipio_ibge": "3302858",
+      "municipio_nome": "Mesquita",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 922
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 21
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 279
+    },
+    {
+      "municipio_ibge": "3302908",
+      "municipio_nome": "Miguel Pereira",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 170
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 27
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 8
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 269
+    },
+    {
+      "municipio_ibge": "3303005",
+      "municipio_nome": "Miracema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 57
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 39
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 136
+    },
+    {
+      "municipio_ibge": "3303104",
+      "municipio_nome": "Natividade",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 123
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 22
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 71
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 235
+    },
+    {
+      "municipio_ibge": "3303203",
+      "municipio_nome": "Nilópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 151
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 335
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 95
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 3782
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio_nome": "Niterói",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2065
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 69
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1558
+    },
+    {
+      "municipio_ibge": "3303401",
+      "municipio_nome": "Nova Friburgo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 816
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 260
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 361
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2550
+    },
+    {
+      "municipio_ibge": "3303500",
+      "municipio_nome": "Nova Iguaçu",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1489
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 14
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 341
+    },
+    {
+      "municipio_ibge": "3303609",
+      "municipio_nome": "Paracambi",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 294
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 9
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 486
+    },
+    {
+      "municipio_ibge": "3303708",
+      "municipio_nome": "Paraíba do Sul",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 354
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 61
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 19
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 413
+    },
+    {
+      "municipio_ibge": "3303807",
+      "municipio_nome": "Paraty",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 138
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 32
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 11
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 273
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio_nome": "Paty do Alferes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 123
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 184
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 79
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 3003
+    },
+    {
+      "municipio_ibge": "3303906",
+      "municipio_nome": "Petrópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2158
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 72
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 68
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 243
+    },
+    {
+      "municipio_ibge": "3303955",
+      "municipio_nome": "Pinheiral",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 26
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 29
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 12
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 318
+    },
+    {
+      "municipio_ibge": "3304003",
+      "municipio_nome": "Piraí",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 217
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 20
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 33
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 208
+    },
+    {
+      "municipio_ibge": "3304102",
+      "municipio_nome": "Porciúncula",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 151
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 20
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 12
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 156
+    },
+    {
+      "municipio_ibge": "3304110",
+      "municipio_nome": "Porto Real",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 167
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 7
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 110
+    },
+    {
+      "municipio_ibge": "3304128",
+      "municipio_nome": "Quatis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 87
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 76
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 66
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1361
+    },
+    {
+      "municipio_ibge": "3304144",
+      "municipio_nome": "Queimados",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 336
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 11
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 308
+    },
+    {
+      "municipio_ibge": "3304151",
+      "municipio_nome": "Quissamã",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 317
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 64
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 83
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1211
+    },
+    {
+      "municipio_ibge": "3304201",
+      "municipio_nome": "Resende",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 704
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 31
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 651
+    },
+    {
+      "municipio_ibge": "3304300",
+      "municipio_nome": "Rio Bonito",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 495
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 14
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 164
+    },
+    {
+      "municipio_ibge": "3304409",
+      "municipio_nome": "Rio Claro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 70
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 70
+    },
+    {
+      "municipio_ibge": "3304508",
+      "municipio_nome": "Rio das Flores",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 67
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1008
+    },
+    {
+      "municipio_ibge": "3304524",
+      "municipio_nome": "Rio das Ostras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 742
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 1496
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 592
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 57805
+    },
+    {
+      "municipio_ibge": "3304557",
+      "municipio_nome": "Rio de Janeiro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 31988
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 77
+    },
+    {
+      "municipio_ibge": "3304607",
+      "municipio_nome": "Santa Maria Madalena",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 63
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 74
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 45
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 369
+    },
+    {
+      "municipio_ibge": "3304706",
+      "municipio_nome": "Santo Antônio de Pádua",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 76
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 3
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 354
+    },
+    {
+      "municipio_ibge": "3304755",
+      "municipio_nome": "São Francisco de Itabapoana",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 176
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 64
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 19
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 358
+    },
+    {
+      "municipio_ibge": "3304805",
+      "municipio_nome": "São Fidélis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 347
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 187
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 4696
+    },
+    {
+      "municipio_ibge": "3304904",
+      "municipio_nome": "São Gonçalo",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 2969
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 20
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 19
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 501
+    },
+    {
+      "municipio_ibge": "3305000",
+      "municipio_nome": "São João da Barra",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 369
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 19
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 15
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2061
+    },
+    {
+      "municipio_ibge": "3305109",
+      "municipio_nome": "São João de Meriti",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 933
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 69
+    },
+    {
+      "municipio_ibge": "3305133",
+      "municipio_nome": "São José de Ubá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 93
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 54
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 295
+    },
+    {
+      "municipio_ibge": "3305158",
+      "municipio_nome": "São José do Vale do Rio Preto",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 297
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 115
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 49
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 931
+    },
+    {
+      "municipio_ibge": "3305208",
+      "municipio_nome": "São Pedro da Aldeia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 492
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 60
+    },
+    {
+      "municipio_ibge": "3305307",
+      "municipio_nome": "São Sebastião do Alto",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 41
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 153
+    },
+    {
+      "municipio_ibge": "3305406",
+      "municipio_nome": "Sapucaia",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 83
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 27
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 12
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 697
+    },
+    {
+      "municipio_ibge": "3305505",
+      "municipio_nome": "Saquarema",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 502
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 10
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 1
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 838
+    },
+    {
+      "municipio_ibge": "3305554",
+      "municipio_nome": "Seropédica",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 254
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 14
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 216
+    },
+    {
+      "municipio_ibge": "3305604",
+      "municipio_nome": "Silva Jardim",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 99
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 34
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 104
+    },
+    {
+      "municipio_ibge": "3305703",
+      "municipio_nome": "Sumidouro",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 79
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 18
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 19
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 274
+    },
+    {
+      "municipio_ibge": "3305752",
+      "municipio_nome": "Tanguá",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 13
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 129
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 38
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 1244
+    },
+    {
+      "municipio_ibge": "3305802",
+      "municipio_nome": "Teresópolis",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 1047
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 56
+    },
+    {
+      "municipio_ibge": "3305901",
+      "municipio_nome": "Trajano de Moraes",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 16
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 20
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 4
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 671
+    },
+    {
+      "municipio_ibge": "3306008",
+      "municipio_nome": "Três Rios",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 229
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 5
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 2
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 607
+    },
+    {
+      "municipio_ibge": "3306107",
+      "municipio_nome": "Valença",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 401
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 9
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 111
+    },
+    {
+      "municipio_ibge": "3306156",
+      "municipio_nome": "Varre-Sai",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 100
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 65
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 36
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 399
+    },
+    {
+      "municipio_ibge": "3306206",
+      "municipio_nome": "Vassouras",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 54
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose",
+      "doses_aplicadas": 346
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "Dose única",
+      "doses_aplicadas": 141
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "1ª dose",
+      "doses_aplicadas": 2270
+    },
+    {
+      "municipio_ibge": "3306305",
+      "municipio_nome": "Volta Redonda",
+      "vacina": "TRIPLICE VIRAL",
+      "dose": "2ª dose",
+      "doses_aplicadas": 752
+    }
+  ]
+}

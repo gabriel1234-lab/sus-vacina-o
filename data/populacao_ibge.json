@@ -1,0 +1,930 @@
+{
+  "uf": "RJ",
+  "agregado": "9514",
+  "periodo": "2022",
+  "gerado_em": "2026-12-02T01:08:11.521369+00:00",
+  "fonte": "IBGE — API Agregados v3 (Tabela 9514, Censo Demográfico 2022)",
+  "observacao": "Quando o recorte anual simples não está disponível diretamente, a população menor de 1 ano e de 1 ano é estimada pela fração 1/5 do grupo 0 a 4 anos.",
+  "municipios": [
+    {
+      "codigo_ibge": "3300100",
+      "nome": "Angra dos Reis",
+      "faixas": {
+        "total": 167434,
+        "0_a_4_anos": 10806,
+        "menor_1_ano": 1901,
+        "1_ano": 1980
+      }
+    },
+    {
+      "codigo_ibge": "3300159",
+      "nome": "Aperibé",
+      "faixas": {
+        "total": 11034,
+        "0_a_4_anos": 613,
+        "menor_1_ano": 125,
+        "1_ano": 119
+      }
+    },
+    {
+      "codigo_ibge": "3300209",
+      "nome": "Araruama",
+      "faixas": {
+        "total": 129671,
+        "0_a_4_anos": 7335,
+        "menor_1_ano": 1315,
+        "1_ano": 1322
+      }
+    },
+    {
+      "codigo_ibge": "3300225",
+      "nome": "Areal",
+      "faixas": {
+        "total": 11828,
+        "0_a_4_anos": 750,
+        "menor_1_ano": 135,
+        "1_ano": 135
+      }
+    },
+    {
+      "codigo_ibge": "3300233",
+      "nome": "Armação dos Búzios",
+      "faixas": {
+        "total": 40006,
+        "0_a_4_anos": 2331,
+        "menor_1_ano": 405,
+        "1_ano": 389
+      }
+    },
+    {
+      "codigo_ibge": "3300258",
+      "nome": "Arraial do Cabo",
+      "faixas": {
+        "total": 30986,
+        "0_a_4_anos": 1664,
+        "menor_1_ano": 295,
+        "1_ano": 274
+      }
+    },
+    {
+      "codigo_ibge": "3300308",
+      "nome": "Barra do Piraí",
+      "faixas": {
+        "total": 92883,
+        "0_a_4_anos": 5219,
+        "menor_1_ano": 977,
+        "1_ano": 988
+      }
+    },
+    {
+      "codigo_ibge": "3300407",
+      "nome": "Barra Mansa",
+      "faixas": {
+        "total": 169894,
+        "0_a_4_anos": 9054,
+        "menor_1_ano": 1636,
+        "1_ano": 1664
+      }
+    },
+    {
+      "codigo_ibge": "3300456",
+      "nome": "Belford Roxo",
+      "faixas": {
+        "total": 483087,
+        "0_a_4_anos": 30103,
+        "menor_1_ano": 5310,
+        "1_ano": 5079
+      }
+    },
+    {
+      "codigo_ibge": "3300506",
+      "nome": "Bom Jardim",
+      "faixas": {
+        "total": 28102,
+        "0_a_4_anos": 1632,
+        "menor_1_ano": 280,
+        "1_ano": 324
+      }
+    },
+    {
+      "codigo_ibge": "3300605",
+      "nome": "Bom Jesus do Itabapoana",
+      "faixas": {
+        "total": 35173,
+        "0_a_4_anos": 2106,
+        "menor_1_ano": 398,
+        "1_ano": 406
+      }
+    },
+    {
+      "codigo_ibge": "3300704",
+      "nome": "Cabo Frio",
+      "faixas": {
+        "total": 222161,
+        "0_a_4_anos": 13306,
+        "menor_1_ano": 2402,
+        "1_ano": 2373
+      }
+    },
+    {
+      "codigo_ibge": "3300803",
+      "nome": "Cachoeiras de Macacu",
+      "faixas": {
+        "total": 56943,
+        "0_a_4_anos": 3359,
+        "menor_1_ano": 606,
+        "1_ano": 573
+      }
+    },
+    {
+      "codigo_ibge": "3300902",
+      "nome": "Cambuci",
+      "faixas": {
+        "total": 14616,
+        "0_a_4_anos": 727,
+        "menor_1_ano": 138,
+        "1_ano": 129
+      }
+    },
+    {
+      "codigo_ibge": "3300936",
+      "nome": "Carapebus",
+      "faixas": {
+        "total": 13847,
+        "0_a_4_anos": 781,
+        "menor_1_ano": 128,
+        "1_ano": 148
+      }
+    },
+    {
+      "codigo_ibge": "3300951",
+      "nome": "Comendador Levy Gasparian",
+      "faixas": {
+        "total": 8741,
+        "0_a_4_anos": 529,
+        "menor_1_ano": 88,
+        "1_ano": 91
+      }
+    },
+    {
+      "codigo_ibge": "3301009",
+      "nome": "Campos dos Goytacazes",
+      "faixas": {
+        "total": 483540,
+        "0_a_4_anos": 30196,
+        "menor_1_ano": 5560,
+        "1_ano": 5474
+      }
+    },
+    {
+      "codigo_ibge": "3301108",
+      "nome": "Cantagalo",
+      "faixas": {
+        "total": 19390,
+        "0_a_4_anos": 1098,
+        "menor_1_ano": 215,
+        "1_ano": 228
+      }
+    },
+    {
+      "codigo_ibge": "3301157",
+      "nome": "Cardoso Moreira",
+      "faixas": {
+        "total": 12958,
+        "0_a_4_anos": 738,
+        "menor_1_ano": 127,
+        "1_ano": 151
+      }
+    },
+    {
+      "codigo_ibge": "3301207",
+      "nome": "Carmo",
+      "faixas": {
+        "total": 17198,
+        "0_a_4_anos": 928,
+        "menor_1_ano": 154,
+        "1_ano": 173
+      }
+    },
+    {
+      "codigo_ibge": "3301306",
+      "nome": "Casimiro de Abreu",
+      "faixas": {
+        "total": 46110,
+        "0_a_4_anos": 2903,
+        "menor_1_ano": 528,
+        "1_ano": 518
+      }
+    },
+    {
+      "codigo_ibge": "3301405",
+      "nome": "Conceição de Macabu",
+      "faixas": {
+        "total": 21104,
+        "0_a_4_anos": 1334,
+        "menor_1_ano": 271,
+        "1_ano": 243
+      }
+    },
+    {
+      "codigo_ibge": "3301504",
+      "nome": "Cordeiro",
+      "faixas": {
+        "total": 20783,
+        "0_a_4_anos": 1186,
+        "menor_1_ano": 188,
+        "1_ano": 209
+      }
+    },
+    {
+      "codigo_ibge": "3301603",
+      "nome": "Duas Barras",
+      "faixas": {
+        "total": 10980,
+        "0_a_4_anos": 629,
+        "menor_1_ano": 115,
+        "1_ano": 115
+      }
+    },
+    {
+      "codigo_ibge": "3301702",
+      "nome": "Duque de Caxias",
+      "faixas": {
+        "total": 808161,
+        "0_a_4_anos": 49627,
+        "menor_1_ano": 8639,
+        "1_ano": 9017
+      }
+    },
+    {
+      "codigo_ibge": "3301801",
+      "nome": "Engenheiro Paulo de Frontin",
+      "faixas": {
+        "total": 12242,
+        "0_a_4_anos": 642,
+        "menor_1_ano": 111,
+        "1_ano": 116
+      }
+    },
+    {
+      "codigo_ibge": "3301850",
+      "nome": "Guapimirim",
+      "faixas": {
+        "total": 51696,
+        "0_a_4_anos": 3193,
+        "menor_1_ano": 554,
+        "1_ano": 572
+      }
+    },
+    {
+      "codigo_ibge": "3301876",
+      "nome": "Iguaba Grande",
+      "faixas": {
+        "total": 27920,
+        "0_a_4_anos": 1450,
+        "menor_1_ano": 250,
+        "1_ano": 241
+      }
+    },
+    {
+      "codigo_ibge": "3301900",
+      "nome": "Itaboraí",
+      "faixas": {
+        "total": 224267,
+        "0_a_4_anos": 13269,
+        "menor_1_ano": 2451,
+        "1_ano": 2376
+      }
+    },
+    {
+      "codigo_ibge": "3302007",
+      "nome": "Itaguaí",
+      "faixas": {
+        "total": 116841,
+        "0_a_4_anos": 7625,
+        "menor_1_ano": 1368,
+        "1_ano": 1421
+      }
+    },
+    {
+      "codigo_ibge": "3302056",
+      "nome": "Italva",
+      "faixas": {
+        "total": 14073,
+        "0_a_4_anos": 707,
+        "menor_1_ano": 115,
+        "1_ano": 129
+      }
+    },
+    {
+      "codigo_ibge": "3302106",
+      "nome": "Itaocara",
+      "faixas": {
+        "total": 22919,
+        "0_a_4_anos": 1159,
+        "menor_1_ano": 203,
+        "1_ano": 207
+      }
+    },
+    {
+      "codigo_ibge": "3302205",
+      "nome": "Itaperuna",
+      "faixas": {
+        "total": 101041,
+        "0_a_4_anos": 5455,
+        "menor_1_ano": 1023,
+        "1_ano": 973
+      }
+    },
+    {
+      "codigo_ibge": "3302254",
+      "nome": "Itatiaia",
+      "faixas": {
+        "total": 30908,
+        "0_a_4_anos": 1841,
+        "menor_1_ano": 337,
+        "1_ano": 309
+      }
+    },
+    {
+      "codigo_ibge": "3302270",
+      "nome": "Japeri",
+      "faixas": {
+        "total": 96289,
+        "0_a_4_anos": 6024,
+        "menor_1_ano": 964,
+        "1_ano": 1046
+      }
+    },
+    {
+      "codigo_ibge": "3302304",
+      "nome": "Laje do Muriaé",
+      "faixas": {
+        "total": 7336,
+        "0_a_4_anos": 425,
+        "menor_1_ano": 70,
+        "1_ano": 88
+      }
+    },
+    {
+      "codigo_ibge": "3302403",
+      "nome": "Macaé",
+      "faixas": {
+        "total": 246391,
+        "0_a_4_anos": 16251,
+        "menor_1_ano": 2900,
+        "1_ano": 2920
+      }
+    },
+    {
+      "codigo_ibge": "3302452",
+      "nome": "Macuco",
+      "faixas": {
+        "total": 5415,
+        "0_a_4_anos": 280,
+        "menor_1_ano": 44,
+        "1_ano": 57
+      }
+    },
+    {
+      "codigo_ibge": "3302502",
+      "nome": "Magé",
+      "faixas": {
+        "total": 228127,
+        "0_a_4_anos": 14589,
+        "menor_1_ano": 2565,
+        "1_ano": 2749
+      }
+    },
+    {
+      "codigo_ibge": "3302601",
+      "nome": "Mangaratiba",
+      "faixas": {
+        "total": 41220,
+        "0_a_4_anos": 2209,
+        "menor_1_ano": 407,
+        "1_ano": 388
+      }
+    },
+    {
+      "codigo_ibge": "3302700",
+      "nome": "Maricá",
+      "faixas": {
+        "total": 197277,
+        "0_a_4_anos": 10412,
+        "menor_1_ano": 1873,
+        "1_ano": 1840
+      }
+    },
+    {
+      "codigo_ibge": "3302809",
+      "nome": "Mendes",
+      "faixas": {
+        "total": 17502,
+        "0_a_4_anos": 921,
+        "menor_1_ano": 155,
+        "1_ano": 156
+      }
+    },
+    {
+      "codigo_ibge": "3302858",
+      "nome": "Mesquita",
+      "faixas": {
+        "total": 167127,
+        "0_a_4_anos": 9510,
+        "menor_1_ano": 1601,
+        "1_ano": 1703
+      }
+    },
+    {
+      "codigo_ibge": "3302908",
+      "nome": "Miguel Pereira",
+      "faixas": {
+        "total": 26582,
+        "0_a_4_anos": 1315,
+        "menor_1_ano": 186,
+        "1_ano": 260
+      }
+    },
+    {
+      "codigo_ibge": "3303005",
+      "nome": "Miracema",
+      "faixas": {
+        "total": 26881,
+        "0_a_4_anos": 1671,
+        "menor_1_ano": 322,
+        "1_ano": 296
+      }
+    },
+    {
+      "codigo_ibge": "3303104",
+      "nome": "Natividade",
+      "faixas": {
+        "total": 15074,
+        "0_a_4_anos": 822,
+        "menor_1_ano": 162,
+        "1_ano": 150
+      }
+    },
+    {
+      "codigo_ibge": "3303203",
+      "nome": "Nilópolis",
+      "faixas": {
+        "total": 146774,
+        "0_a_4_anos": 7511,
+        "menor_1_ano": 1360,
+        "1_ano": 1297
+      }
+    },
+    {
+      "codigo_ibge": "3303302",
+      "nome": "Niterói",
+      "faixas": {
+        "total": 481749,
+        "0_a_4_anos": 21643,
+        "menor_1_ano": 3683,
+        "1_ano": 3929
+      }
+    },
+    {
+      "codigo_ibge": "3303401",
+      "nome": "Nova Friburgo",
+      "faixas": {
+        "total": 189939,
+        "0_a_4_anos": 9321,
+        "menor_1_ano": 1630,
+        "1_ano": 1673
+      }
+    },
+    {
+      "codigo_ibge": "3303500",
+      "nome": "Nova Iguaçu",
+      "faixas": {
+        "total": 785867,
+        "0_a_4_anos": 47372,
+        "menor_1_ano": 8329,
+        "1_ano": 8342
+      }
+    },
+    {
+      "codigo_ibge": "3303609",
+      "nome": "Paracambi",
+      "faixas": {
+        "total": 41375,
+        "0_a_4_anos": 2152,
+        "menor_1_ano": 381,
+        "1_ano": 456
+      }
+    },
+    {
+      "codigo_ibge": "3303708",
+      "nome": "Paraíba do Sul",
+      "faixas": {
+        "total": 42063,
+        "0_a_4_anos": 2429,
+        "menor_1_ano": 441,
+        "1_ano": 451
+      }
+    },
+    {
+      "codigo_ibge": "3303807",
+      "nome": "Paraty",
+      "faixas": {
+        "total": 45243,
+        "0_a_4_anos": 2984,
+        "menor_1_ano": 560,
+        "1_ano": 525
+      }
+    },
+    {
+      "codigo_ibge": "3303856",
+      "nome": "Paty do Alferes",
+      "faixas": {
+        "total": 29619,
+        "0_a_4_anos": 1861,
+        "menor_1_ano": 345,
+        "1_ano": 335
+      }
+    },
+    {
+      "codigo_ibge": "3303906",
+      "nome": "Petrópolis",
+      "faixas": {
+        "total": 278881,
+        "0_a_4_anos": 14400,
+        "menor_1_ano": 2512,
+        "1_ano": 2469
+      }
+    },
+    {
+      "codigo_ibge": "3303955",
+      "nome": "Pinheiral",
+      "faixas": {
+        "total": 24298,
+        "0_a_4_anos": 1431,
+        "menor_1_ano": 246,
+        "1_ano": 261
+      }
+    },
+    {
+      "codigo_ibge": "3304003",
+      "nome": "Piraí",
+      "faixas": {
+        "total": 27474,
+        "0_a_4_anos": 1645,
+        "menor_1_ano": 325,
+        "1_ano": 296
+      }
+    },
+    {
+      "codigo_ibge": "3304102",
+      "nome": "Porciúncula",
+      "faixas": {
+        "total": 17288,
+        "0_a_4_anos": 1077,
+        "menor_1_ano": 203,
+        "1_ano": 209
+      }
+    },
+    {
+      "codigo_ibge": "3304110",
+      "nome": "Porto Real",
+      "faixas": {
+        "total": 20373,
+        "0_a_4_anos": 1296,
+        "menor_1_ano": 238,
+        "1_ano": 256
+      }
+    },
+    {
+      "codigo_ibge": "3304128",
+      "nome": "Quatis",
+      "faixas": {
+        "total": 13682,
+        "0_a_4_anos": 793,
+        "menor_1_ano": 133,
+        "1_ano": 162
+      }
+    },
+    {
+      "codigo_ibge": "3304144",
+      "nome": "Queimados",
+      "faixas": {
+        "total": 140523,
+        "0_a_4_anos": 9061,
+        "menor_1_ano": 1633,
+        "1_ano": 1611
+      }
+    },
+    {
+      "codigo_ibge": "3304151",
+      "nome": "Quissamã",
+      "faixas": {
+        "total": 22393,
+        "0_a_4_anos": 1391,
+        "menor_1_ano": 256,
+        "1_ano": 262
+      }
+    },
+    {
+      "codigo_ibge": "3304201",
+      "nome": "Resende",
+      "faixas": {
+        "total": 129612,
+        "0_a_4_anos": 7195,
+        "menor_1_ano": 1321,
+        "1_ano": 1314
+      }
+    },
+    {
+      "codigo_ibge": "3304300",
+      "nome": "Rio Bonito",
+      "faixas": {
+        "total": 56276,
+        "0_a_4_anos": 3226,
+        "menor_1_ano": 598,
+        "1_ano": 601
+      }
+    },
+    {
+      "codigo_ibge": "3304409",
+      "nome": "Rio Claro",
+      "faixas": {
+        "total": 17401,
+        "0_a_4_anos": 921,
+        "menor_1_ano": 172,
+        "1_ano": 162
+      }
+    },
+    {
+      "codigo_ibge": "3304508",
+      "nome": "Rio das Flores",
+      "faixas": {
+        "total": 8954,
+        "0_a_4_anos": 515,
+        "menor_1_ano": 87,
+        "1_ano": 103
+      }
+    },
+    {
+      "codigo_ibge": "3304524",
+      "nome": "Rio das Ostras",
+      "faixas": {
+        "total": 156491,
+        "0_a_4_anos": 9397,
+        "menor_1_ano": 1619,
+        "1_ano": 1686
+      }
+    },
+    {
+      "codigo_ibge": "3304557",
+      "nome": "Rio de Janeiro",
+      "faixas": {
+        "total": 6211223,
+        "0_a_4_anos": 310648,
+        "menor_1_ano": 54337,
+        "1_ano": 55996
+      }
+    },
+    {
+      "codigo_ibge": "3304607",
+      "nome": "Santa Maria Madalena",
+      "faixas": {
+        "total": 10232,
+        "0_a_4_anos": 537,
+        "menor_1_ano": 99,
+        "1_ano": 109
+      }
+    },
+    {
+      "codigo_ibge": "3304706",
+      "nome": "Santo Antônio de Pádua",
+      "faixas": {
+        "total": 41325,
+        "0_a_4_anos": 2462,
+        "menor_1_ano": 452,
+        "1_ano": 450
+      }
+    },
+    {
+      "codigo_ibge": "3304755",
+      "nome": "São Francisco de Itabapoana",
+      "faixas": {
+        "total": 45059,
+        "0_a_4_anos": 2976,
+        "menor_1_ano": 583,
+        "1_ano": 542
+      }
+    },
+    {
+      "codigo_ibge": "3304805",
+      "nome": "São Fidélis",
+      "faixas": {
+        "total": 38961,
+        "0_a_4_anos": 2173,
+        "menor_1_ano": 394,
+        "1_ano": 370
+      }
+    },
+    {
+      "codigo_ibge": "3304904",
+      "nome": "São Gonçalo",
+      "faixas": {
+        "total": 896744,
+        "0_a_4_anos": 46231,
+        "menor_1_ano": 8068,
+        "1_ano": 8181
+      }
+    },
+    {
+      "codigo_ibge": "3305000",
+      "nome": "São João da Barra",
+      "faixas": {
+        "total": 36573,
+        "0_a_4_anos": 2074,
+        "menor_1_ano": 371,
+        "1_ano": 352
+      }
+    },
+    {
+      "codigo_ibge": "3305109",
+      "nome": "São João de Meriti",
+      "faixas": {
+        "total": 440962,
+        "0_a_4_anos": 24463,
+        "menor_1_ano": 4014,
+        "1_ano": 4072
+      }
+    },
+    {
+      "codigo_ibge": "3305133",
+      "nome": "São José de Ubá",
+      "faixas": {
+        "total": 7070,
+        "0_a_4_anos": 399,
+        "menor_1_ano": 84,
+        "1_ano": 83
+      }
+    },
+    {
+      "codigo_ibge": "3305158",
+      "nome": "São José do Vale do Rio Preto",
+      "faixas": {
+        "total": 22080,
+        "0_a_4_anos": 1493,
+        "menor_1_ano": 298,
+        "1_ano": 272
+      }
+    },
+    {
+      "codigo_ibge": "3305208",
+      "nome": "São Pedro da Aldeia",
+      "faixas": {
+        "total": 104029,
+        "0_a_4_anos": 6563,
+        "menor_1_ano": 1170,
+        "1_ano": 1204
+      }
+    },
+    {
+      "codigo_ibge": "3305307",
+      "nome": "São Sebastião do Alto",
+      "faixas": {
+        "total": 7750,
+        "0_a_4_anos": 455,
+        "menor_1_ano": 80,
+        "1_ano": 83
+      }
+    },
+    {
+      "codigo_ibge": "3305406",
+      "nome": "Sapucaia",
+      "faixas": {
+        "total": 17729,
+        "0_a_4_anos": 968,
+        "menor_1_ano": 191,
+        "1_ano": 178
+      }
+    },
+    {
+      "codigo_ibge": "3305505",
+      "nome": "Saquarema",
+      "faixas": {
+        "total": 89559,
+        "0_a_4_anos": 4950,
+        "menor_1_ano": 867,
+        "1_ano": 931
+      }
+    },
+    {
+      "codigo_ibge": "3305554",
+      "nome": "Seropédica",
+      "faixas": {
+        "total": 80596,
+        "0_a_4_anos": 5126,
+        "menor_1_ano": 911,
+        "1_ano": 973
+      }
+    },
+    {
+      "codigo_ibge": "3305604",
+      "nome": "Silva Jardim",
+      "faixas": {
+        "total": 21352,
+        "0_a_4_anos": 1358,
+        "menor_1_ano": 234,
+        "1_ano": 245
+      }
+    },
+    {
+      "codigo_ibge": "3305703",
+      "nome": "Sumidouro",
+      "faixas": {
+        "total": 15206,
+        "0_a_4_anos": 970,
+        "menor_1_ano": 164,
+        "1_ano": 190
+      }
+    },
+    {
+      "codigo_ibge": "3305752",
+      "nome": "Tanguá",
+      "faixas": {
+        "total": 31086,
+        "0_a_4_anos": 1926,
+        "menor_1_ano": 346,
+        "1_ano": 340
+      }
+    },
+    {
+      "codigo_ibge": "3305802",
+      "nome": "Teresópolis",
+      "faixas": {
+        "total": 165123,
+        "0_a_4_anos": 9087,
+        "menor_1_ano": 1620,
+        "1_ano": 1635
+      }
+    },
+    {
+      "codigo_ibge": "3305901",
+      "nome": "Trajano de Moraes",
+      "faixas": {
+        "total": 10302,
+        "0_a_4_anos": 561,
+        "menor_1_ano": 104,
+        "1_ano": 101
+      }
+    },
+    {
+      "codigo_ibge": "3306008",
+      "nome": "Três Rios",
+      "faixas": {
+        "total": 78346,
+        "0_a_4_anos": 4533,
+        "menor_1_ano": 856,
+        "1_ano": 784
+      }
+    },
+    {
+      "codigo_ibge": "3306107",
+      "nome": "Valença",
+      "faixas": {
+        "total": 68088,
+        "0_a_4_anos": 3553,
+        "menor_1_ano": 636,
+        "1_ano": 647
+      }
+    },
+    {
+      "codigo_ibge": "3306156",
+      "nome": "Varre-Sai",
+      "faixas": {
+        "total": 10207,
+        "0_a_4_anos": 701,
+        "menor_1_ano": 160,
+        "1_ano": 97
+      }
+    },
+    {
+      "codigo_ibge": "3306206",
+      "nome": "Vassouras",
+      "faixas": {
+        "total": 33976,
+        "0_a_4_anos": 2021,
+        "menor_1_ano": 375,
+        "1_ano": 393
+      }
+    },
+    {
+      "codigo_ibge": "3306305",
+      "nome": "Volta Redonda",
+      "faixas": {
+        "total": 261563,
+        "0_a_4_anos": 13196,
+        "menor_1_ano": 2438,
+        "1_ano": 2443
+      }
+    }
+  ]
+}

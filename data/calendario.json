@@ -1,0 +1,392 @@
+[
+  {
+    "vacina": "hepatite B",
+    "idade_meses_inicio": 0,
+    "doses": "1 dose",
+    "observação": "Calendário da Criança (Ao nascer). Doenças evitadas: hepatite B e hepatite D."
+  },
+  {
+    "vacina": "BCG",
+    "idade_meses_inicio": 0,
+    "doses": "dose única",
+    "observação": "Calendário da Criança (Ao nascer). Doenças evitadas: formas graves e disseminadas da tuberculose e, também, com efeito protetor contra a hanseníase."
+  },
+  {
+    "vacina": "penta (DTP+Hib+HB)",
+    "idade_meses_inicio": 2,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (2 meses). Doenças evitadas: difteria, tétano, coqueluche, infecções causadas pelo H. influenzae b e hepatite B."
+  },
+  {
+    "vacina": "poliomielite inativada VIP",
+    "idade_meses_inicio": 2,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (2 meses). Doenças evitadas: poliomielite (paralisia infantil)."
+  },
+  {
+    "vacina": "rotavírus humano",
+    "idade_meses_inicio": 2,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (2 meses). Doenças evitadas: gastrenterite viral (diarreia e vômitos) causada pelo rotavírus. Nota 1: A 1ª dose deve ser aplicada entre 1 mês 15 dias e 11 meses 29 dias de idade; intervalo de 60 dias entre as doses."
+  },
+  {
+    "vacina": "pneumocócica 20-valente",
+    "idade_meses_inicio": 2,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (2 meses). Doenças evitadas: doenças pneumocócicas invasivas."
+  },
+  {
+    "vacina": "meningocócica C",
+    "idade_meses_inicio": 3,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (3 meses). Doenças evitadas: doenças meningocócicas causadas pelo sorogrupo C."
+  },
+  {
+    "vacina": "penta (DTP+Hib+HB)",
+    "idade_meses_inicio": 4,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (4 meses). Doenças evitadas: difteria, tétano, coqueluche, infecções causadas pelo H. influenzae b e hepatite B."
+  },
+  {
+    "vacina": "poliomielite inativada VIP",
+    "idade_meses_inicio": 4,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (4 meses). Doenças evitadas: poliomielite (paralisia infantil)."
+  },
+  {
+    "vacina": "rotavírus humano",
+    "idade_meses_inicio": 4,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (4 meses). Doenças evitadas: gastrenterite viral (diarreia e vômitos) causada pelo rotavírus. Nota 1: A 2ª dose deve ser aplicada entre 3 meses 15 dias e 23 meses 29 dias de idade; intervalo de 60 dias entre as doses."
+  },
+  {
+    "vacina": "pneumocócica 10-valente",
+    "idade_meses_inicio": 4,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (4 meses). Doenças evitadas: doenças pneumocócicas invasivas."
+  },
+  {
+    "vacina": "meningocócica C",
+    "idade_meses_inicio": 5,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (5 meses). Doenças evitadas: doenças meningocócicas causadas pelo sorogrupo C."
+  },
+  {
+    "vacina": "penta (DTP+Hib+HB)",
+    "idade_meses_inicio": 6,
+    "doses": "3ª dose",
+    "observação": "Calendário da Criança (6 meses). Doenças evitadas: difteria, tétano, coqueluche, infecções causadas pelo H. influenzae b e hepatite B."
+  },
+  {
+    "vacina": "poliomielite inativada VIP",
+    "idade_meses_inicio": 6,
+    "doses": "3ª dose",
+    "observação": "Calendário da Criança (6 meses). Doenças evitadas: poliomielite (paralisia infantil)."
+  },
+  {
+    "vacina": "influenza trivalente",
+    "idade_meses_inicio": 6,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (6 meses). Doenças evitadas: influenza (gripe). Nota 2: Entre 6 meses e 5 anos, 11 meses e 29 dias deve ser vacinada todo ano (2 doses com 30 dias de intervalo na 1ª vez; 1 dose por ano nos anos seguintes)."
+  },
+  {
+    "vacina": "covid-19",
+    "idade_meses_inicio": 6,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (6 meses). Doenças evitadas: formas graves de covid-19 causadas pelo vírus SARS-CoV-2. Nota 3: Vacinar até 4 anos, 11 meses e 29 dias."
+  },
+  {
+    "vacina": "febre amarela",
+    "idade_meses_inicio": 6,
+    "doses": "1 dose, em casos excepcionais",
+    "observação": "Calendário da Criança (6 a 8 meses). Doenças evitadas: febre amarela. Nota 4: Recomendada para 6 a 8 meses quando há alto risco / área com circulação viral confirmada, precedida de avaliação risco-benefício."
+  },
+  {
+    "vacina": "covid-19",
+    "idade_meses_inicio": 7,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (7 meses). Doenças evitadas: formas graves de covid-19 causadas pelo vírus SARS-CoV-2. Nota 3: Intervalo mínimo de 4 semanas entre a 1ª e a 2ª dose."
+  },
+  {
+    "vacina": "covid-19",
+    "idade_meses_inicio": 9,
+    "doses": "3ª dose",
+    "observação": "Calendário da Criança (9 meses). Doenças evitadas: formas graves de covid-19 causadas pelo vírus SARS-CoV-2. Nota 3: Intervalo mínimo de 8 semanas entre a 2ª e a 3ª dose."
+  },
+  {
+    "vacina": "febre amarela",
+    "idade_meses_inicio": 9,
+    "doses": "1 dose",
+    "observação": "Calendário da Criança (9 meses). Doenças evitadas: febre amarela."
+  },
+  {
+    "vacina": "pneumocócica 20-valente",
+    "idade_meses_inicio": 12,
+    "doses": "1 dose de reforço",
+    "observação": "Calendário da Criança (12 meses). Doenças evitadas: doenças pneumocócicas invasivas."
+  },
+  {
+    "vacina": "meningocócica ACWY",
+    "idade_meses_inicio": 12,
+    "doses": "1 dose",
+    "observação": "Calendário da Criança (12 meses). Doenças evitadas: doenças meningocócicas causadas pelos sorogrupos A, C, W-135 e Y."
+  },
+  {
+    "vacina": "tríplice viral SCR",
+    "idade_meses_inicio": 12,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (12 meses). Doenças evitadas: sarampo, caxumba, rubéola e síndrome da rubéola congênita."
+  },
+  {
+    "vacina": "DTP",
+    "idade_meses_inicio": 15,
+    "doses": "1ª dose reforço",
+    "observação": "Calendário da Criança (15 meses). Doenças evitadas: difteria, tétano, coqueluche."
+  },
+  {
+    "vacina": "poliomielite inativada VIP",
+    "idade_meses_inicio": 15,
+    "doses": "1ª dose reforço",
+    "observação": "Calendário da Criança (15 meses). Doenças evitadas: poliomielite (paralisia infantil)."
+  },
+  {
+    "vacina": "tríplice viral SCR",
+    "idade_meses_inicio": 15,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (15 meses). Doenças evitadas: sarampo, caxumba, rubéola e síndrome da rubéola congênita."
+  },
+  {
+    "vacina": "varicela",
+    "idade_meses_inicio": 15,
+    "doses": "1ª dose",
+    "observação": "Calendário da Criança (15 meses). Doenças evitadas: varicela (catapora). Nota 5: Em casos de indisponibilidade da vacina varicela monovalente, a vacina tetraviral poderá ser utilizada."
+  },
+  {
+    "vacina": "hepatite A",
+    "idade_meses_inicio": 15,
+    "doses": "1 dose",
+    "observação": "Calendário da Criança (15 meses). Doenças evitadas: hepatite A."
+  },
+  {
+    "vacina": "DTP",
+    "idade_meses_inicio": 48,
+    "doses": "2ª dose reforço",
+    "observação": "Calendário da Criança (4 anos). Doenças evitadas: difteria, tétano, coqueluche."
+  },
+  {
+    "vacina": "poliomielite inativada VIP",
+    "idade_meses_inicio": 48,
+    "doses": "2ª dose reforço",
+    "observação": "Calendário da Criança (4 anos). Doenças evitadas: poliomielite (paralisia infantil)."
+  },
+  {
+    "vacina": "varicela",
+    "idade_meses_inicio": 48,
+    "doses": "2ª dose",
+    "observação": "Calendário da Criança (4 anos). Doenças evitadas: varicela (catapora). Nota 5: Em casos de indisponibilidade da vacina varicela monovalente, a vacina tetraviral poderá ser utilizada."
+  },
+  {
+    "vacina": "febre amarela",
+    "idade_meses_inicio": 48,
+    "doses": "1 dose reforço",
+    "observação": "Calendário da Criança (4 anos). Doenças evitadas: febre amarela."
+  },
+  {
+    "vacina": "pneumocócica 20-valente",
+    "idade_meses_inicio": 60,
+    "doses": "1 dose",
+    "observação": "Calendário da Criança (5 anos). Doenças evitadas: doenças pneumocócicas invasivas. Nota 6: Somente para os povos indígenas, sem histórico vacinal com pneumo conjugada."
+  },
+  {
+    "vacina": "HPV4",
+    "idade_meses_inicio": 108,
+    "doses": "1 dose",
+    "observação": "Calendário da Criança (9 anos). Doenças evitadas: infecções causadas pelo papilomavírus humano. Nota 7: Em caso de atraso, vacinar até 14 anos, 11 meses e 29 dias; entre 15 e 19 anos, ver estratégia de cada estado."
+  },
+  {
+    "vacina": "HPV4",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose",
+    "observação": "Calendário do Adolescente e Jovem (10 a 24 anos, conforme histórico vacinal). Doenças evitadas: infecções causadas pelo papilomavírus humano. Nota 1: Vacinar até 14 anos, 11 meses e 29 dias em caso de atraso."
+  },
+  {
+    "vacina": "hepatite B",
+    "idade_meses_inicio": 120,
+    "doses": "3 doses",
+    "observação": "Calendário do Adolescente e Jovem (10 a 24 anos, conforme histórico vacinal). Doenças evitadas: hepatite B, hepatite D."
+  },
+  {
+    "vacina": "febre amarela",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose",
+    "observação": "Calendário do Adolescente e Jovem (10 a 24 anos, conforme histórico vacinal). Doenças evitadas: febre amarela. Nota 2: Principalmente para quem vive ou vai viajar para área com circulação viral confirmada (ao menos 10 dias antes)."
+  },
+  {
+    "vacina": "tríplice viral SCR",
+    "idade_meses_inicio": 120,
+    "doses": "2 doses",
+    "observação": "Calendário do Adolescente e Jovem (10 a 24 anos, conforme histórico vacinal). Doenças evitadas: sarampo, caxumba, rubéola, síndrome da rubéola congênita."
+  },
+  {
+    "vacina": "varicela",
+    "idade_meses_inicio": 120,
+    "doses": "2 doses",
+    "observação": "Calendário do Adolescente e Jovem (10 a 24 anos, conforme histórico vacinal). Doenças evitadas: varicela (catapora). Nota 4: Somente para trabalhadores da saúde e povos indígenas, conforme histórico vacinal e sem história da doença."
+  },
+  {
+    "vacina": "pneumocócica 20-valente",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose",
+    "observação": "Calendário do Adolescente e Jovem (10 a 24 anos, conforme histórico vacinal). Doenças evitadas: doenças pneumocócicas invasivas. Nota 5: Somente para povos indígenas, sem histórico vacinal com pneumo conjugada."
+  },
+  {
+    "vacina": "DNG4",
+    "idade_meses_inicio": 120,
+    "doses": "2 doses",
+    "observação": "Calendário do Adolescente e Jovem (10 anos). Doenças evitadas: dengue causada pelos sorotipos 1, 2, 3 e 4. Nota 6: Em caso de atraso, vacinar até 14 anos, 11 meses e 29 dias; utilizar vacinas de um só laboratório."
+  },
+  {
+    "vacina": "hepatite B (Gestante)",
+    "idade_meses_inicio": 120,
+    "doses": "3 doses",
+    "observação": "[Somente durante a gestação — Ao saber da gravidez] Calendário da Gestante. Doenças evitadas: hepatite B e hepatite D."
+  },
+  {
+    "vacina": "dT (Gestante)",
+    "idade_meses_inicio": 120,
+    "doses": "3 doses",
+    "observação": "[Somente durante a gestação — Ao saber da gravidez] Calendário da Gestante. Doenças evitadas: difteria, tétano."
+  },
+  {
+    "vacina": "influenza trivalente (Gestante)",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose por temporada",
+    "observação": "[Somente durante a gestação — Ao saber da gravidez] Calendário da Gestante. Doenças evitadas: influenza (gripe)."
+  },
+  {
+    "vacina": "covid-19 (Gestante)",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose a cada gestação",
+    "observação": "[Somente durante a gestação — Ao saber da gravidez] Calendário da Gestante. Doenças evitadas: formas graves de covid-19 causadas pelo vírus SARS-CoV-2."
+  },
+  {
+    "vacina": "febre amarela (Gestante)",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose (em casos excepcionais)",
+    "observação": "[Somente durante a gestação — Ao saber da gravidez] Calendário da Gestante. Doenças evitadas: febre amarela. Nota 1: Somente em área com circulação viral confirmada e após avaliação risco-benefício."
+  },
+  {
+    "vacina": "dTpa (Gestante)",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose em cada gestação",
+    "observação": "[Somente durante a gestação — A partir da 20ª semana gestacional] Calendário da Gestante. Doenças evitadas: difteria, tétano e coqueluche."
+  },
+  {
+    "vacina": "vírus sincicial respiratório (VVSR) (Gestante)",
+    "idade_meses_inicio": 120,
+    "doses": "1 dose em cada gestação",
+    "observação": "[Somente durante a gestação — A partir da 28ª semana gestacional] Calendário da Gestante. Doenças evitadas: bronquiolite, pneumonia e outras complicações."
+  },
+  {
+    "vacina": "meningite meningocócica ACWY",
+    "idade_meses_inicio": 132,
+    "doses": "1 dose",
+    "observação": "Calendário do Adolescente e Jovem (11 anos). Doenças evitadas: doenças meningocócicas causadas pelos sorogrupos A, C, W-135 e Y. Nota 7: Em caso de atraso, vacinar até 14 anos, 11 meses e 29 dias."
+  },
+  {
+    "vacina": "dT",
+    "idade_meses_inicio": 168,
+    "doses": "3ª dose reforço",
+    "observação": "Calendário do Adolescente e Jovem (14 anos). Doenças evitadas: difteria e tétano."
+  },
+  {
+    "vacina": "dT",
+    "idade_meses_inicio": 288,
+    "doses": "4ª dose reforço",
+    "observação": "Calendário do Adolescente e Jovem (24 anos). Doenças evitadas: difteria e tétano. Nota 8: Para profissionais de saúde, parteiras tradicionais e estagiários que atuam com recém-nascidos, recomenda-se dTpa."
+  },
+  {
+    "vacina": "hepatite B",
+    "idade_meses_inicio": 300,
+    "doses": "3 doses",
+    "observação": "Calendário do Adulto (25 a 59 anos, conforme histórico vacinal). Doenças evitadas: hepatite B, hepatite D."
+  },
+  {
+    "vacina": "dT",
+    "idade_meses_inicio": 300,
+    "doses": "3 doses + reforços periódicos",
+    "observação": "Calendário do Adulto (25 a 59 anos, conforme histórico vacinal). Doenças evitadas: difteria, tétano. Nota 1: 1 dose de reforço aos 34 anos e a cada 10 anos (5 anos em risco); recomenda-se dTpa para profissionais da saúde/parto/RN."
+  },
+  {
+    "vacina": "febre amarela",
+    "idade_meses_inicio": 300,
+    "doses": "1 dose",
+    "observação": "Calendário do Adulto (25 a 59 anos, conforme histórico vacinal). Doenças evitadas: febre amarela. Nota 2: Principalmente para quem vive ou viaja para área com circulação viral confirmada (10 dias antes da viagem)."
+  },
+  {
+    "vacina": "tríplice viral SCR",
+    "idade_meses_inicio": 300,
+    "doses": "até 29 anos: 2 doses; entre 30 e 59 anos: 1 dose; trabalhador de saúde em qualquer idade - 2 doses",
+    "observação": "Calendário do Adulto (25 a 59 anos, conforme histórico vacinal). Doenças evitadas: sarampo, caxumba, rubéola e síndrome da rubéola congênita."
+  },
+  {
+    "vacina": "varicela",
+    "idade_meses_inicio": 300,
+    "doses": "2 doses",
+    "observação": "Calendário do Adulto (25 a 59 anos, conforme histórico vacinal). Doenças evitadas: varicela (catapora). Nota 4: Somente para trabalhadores da saúde e povos indígenas, conforme histórico vacinal e sem história da doença."
+  },
+  {
+    "vacina": "pneumocócica 20-valente",
+    "idade_meses_inicio": 300,
+    "doses": "1 dose",
+    "observação": "Calendário do Adulto (25 a 59 anos, conforme histórico vacinal). Doenças evitadas: doenças pneumocócicas invasivas. Nota 5: Somente para povos indígenas, sem histórico vacinal com pneumo conjugada."
+  },
+  {
+    "vacina": "hepatite B",
+    "idade_meses_inicio": 720,
+    "doses": "3 doses",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: hepatite B, hepatite D."
+  },
+  {
+    "vacina": "dT",
+    "idade_meses_inicio": 720,
+    "doses": "3 doses + reforços periódicos",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: difteria, tétano. Nota 1: 1 dose de reforço a cada 10 anos (5 anos em risco); recomenda-se dTpa para profissionais da saúde/parto/RN."
+  },
+  {
+    "vacina": "febre amarela",
+    "idade_meses_inicio": 720,
+    "doses": "1 dose, em casos excepcionais",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: febre amarela. Nota 2: Somente para não vacinados que vivem ou viajam para área com circulação viral confirmada, após avaliação risco-benefício."
+  },
+  {
+    "vacina": "tríplice viral SCR",
+    "idade_meses_inicio": 720,
+    "doses": "2 doses",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: sarampo, caxumba, rubéola. Nota 3: Somente para trabalhador de saúde, precedido por avaliação pelo serviço de saúde."
+  },
+  {
+    "vacina": "varicela",
+    "idade_meses_inicio": 720,
+    "doses": "2 doses",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: varicela (catapora). Nota 4: Somente para trabalhadores da saúde e povos indígenas, precedido por avaliação."
+  },
+  {
+    "vacina": "pneumocócica 20-valente",
+    "idade_meses_inicio": 720,
+    "doses": "1 dose",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: doenças pneumocócicas invasivas. Nota 5: Entre 60 e 84 anos acamados/institucionalizados; todos os idosos a partir de 85 anos; e povos indígenas sem histórico vacinal com pneumo conjugada."
+  },
+  {
+    "vacina": "influenza trivalente",
+    "idade_meses_inicio": 720,
+    "doses": "1 dose anual a cada temporada",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: influenza (gripe)."
+  },
+  {
+    "vacina": "covid-19",
+    "idade_meses_inicio": 720,
+    "doses": "1 dose semestral",
+    "observação": "Calendário do Idoso (a partir de 60 anos, conforme histórico vacinal). Doenças evitadas: formas graves da covid-19 causadas pelo vírus SARS-CoV-2."
+  }
+]

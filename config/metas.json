@@ -1,0 +1,137 @@
+{
+  "sistema": "Caderneta Viva",
+  "uf": "RJ",
+  "ano": 2022,
+  "aviso_limitacoes": "A cobertura vacinal exibida é uma estimativa sujeita a limitações: sub-registro ou atraso na digitação das doses nos sistemas oficiais (RNDS/SI-PNI), uso de base populacional estimada ou censitária do IBGE (que pode divergir da população residente atual), e aplicação de doses em município diferente do de residência.",
+  "fonte_metas_geral": "Programa Nacional de Imunizações (PNI) / Ministério da Saúde — Metas operacionais de cobertura vacinal (Portarias e Painel de Cobertura Vacinal do MS)",
+  "faixas_mapa": [
+    {
+      "id": "critica",
+      "label": "Abaixo de 50%",
+      "min": 0,
+      "max": 49.99,
+      "cor": "#b91c1c"
+    },
+    {
+      "id": "alerta",
+      "label": "50% a 74,9%",
+      "min": 50,
+      "max": 74.99,
+      "cor": "#ea580c"
+    },
+    {
+      "id": "atencao",
+      "label": "75% a 94,9%",
+      "min": 75,
+      "max": 94.99,
+      "cor": "#eab308"
+    },
+    {
+      "id": "meta",
+      "label": "95% ou mais",
+      "min": 95,
+      "max": 9999,
+      "cor": "#15803d"
+    }
+  ],
+  "vacinas_painel": [
+    {
+      "id": "bcg",
+      "nome": "BCG",
+      "aliases_opendatasus": [
+        "BCG"
+      ],
+      "doses_consideradas": [
+        "DU",
+        "ÚNICA",
+        "UNICA",
+        "DOSE UNICA",
+        "DOSE ÚNICA",
+        "1ª DOSE",
+        "1A DOSE",
+        "D1"
+      ],
+      "faixa_populacao_chave": "menor_1_ano",
+      "faixa_populacao_descricao": "Crianças menores de 1 ano (estimada via faixa 0 a 4 anos / 5 do IBGE)",
+      "meta_percentual": 90,
+      "fonte_meta": "Ministério da Saúde / PNI — Meta de cobertura de 90% para BCG (público menor de 1 ano)"
+    },
+    {
+      "id": "pentavalente",
+      "nome": "Pentavalente (DTP+HB+Hib)",
+      "aliases_opendatasus": [
+        "PENTA",
+        "PENTAVALENTE",
+        "DTP/HB/HIB"
+      ],
+      "doses_consideradas": [
+        "3ª DOSE",
+        "3A DOSE",
+        "D3",
+        "3º REFORÇO"
+      ],
+      "faixa_populacao_chave": "menor_1_ano",
+      "faixa_populacao_descricao": "Crianças menores de 1 ano (3ª dose)",
+      "meta_percentual": 95,
+      "fonte_meta": "Ministério da Saúde / PNI — Meta de cobertura de 95% para esquema básico infantil (3ª dose)"
+    },
+    {
+      "id": "poliomielite",
+      "nome": "Poliomielite (VIP)",
+      "aliases_opendatasus": [
+        "POLIO",
+        "VIP",
+        "VOP",
+        "POLIOMIELITE"
+      ],
+      "doses_consideradas": [
+        "3ª DOSE",
+        "3A DOSE",
+        "D3"
+      ],
+      "faixa_populacao_chave": "menor_1_ano",
+      "faixa_populacao_descricao": "Crianças menores de 1 ano (3ª dose)",
+      "meta_percentual": 95,
+      "fonte_meta": "Ministério da Saúde / PNI — Meta de cobertura de 95% para Poliomielite"
+    },
+    {
+      "id": "triplice_viral",
+      "nome": "Tríplice Viral (SCR - D1)",
+      "aliases_opendatasus": [
+        "TRIPLICE VIRAL",
+        "TRÍPLICE VIRAL",
+        "SCR"
+      ],
+      "doses_consideradas": [
+        "1ª DOSE",
+        "1A DOSE",
+        "D1"
+      ],
+      "faixa_populacao_chave": "1_ano",
+      "faixa_populacao_descricao": "Crianças de 1 ano (1ª dose)",
+      "meta_percentual": 95,
+      "fonte_meta": "Ministério da Saúde / PNI — Meta de cobertura de 95% para Tríplice Viral (D1)"
+    }
+  ],
+  "onde_vacinar": {
+    "titulo": "Encontre uma sala de vacina próxima",
+    "descricao": "Use os canais oficiais do SUS ou consulte a lista local de unidades (quando carregada em data/unidades.json).",
+    "links_oficiais": [
+      {
+        "nome": "Meu SUS Digital (Buscar Unidades de Saúde)",
+        "url": "https://meususdigital.saude.gov.br",
+        "descricao": "Portal oficial do Ministério da Saúde para localizar UBS, postos de vacinação e serviços do SUS."
+      },
+      {
+        "nome": "CNES / DataSUS — Consulta de Estabelecimentos",
+        "url": "https://cnes.datasus.gov.br/pages/estabelecimentos/consulta.jsp",
+        "descricao": "Cadastro Nacional de Estabelecimentos de Saúde com busca por UF e município."
+      },
+      {
+        "nome": "Portal de Vacinação — Ministério da Saúde",
+        "url": "https://www.gov.br/saude/pt-br/vacinacao",
+        "descricao": "Informações oficiais sobre campanhas, calendário nacional e orientações."
+      }
+    ]
+  }
+}

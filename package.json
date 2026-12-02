@@ -1,0 +1,17 @@
+{
+  "name": "caderneta-viva",
+  "version": "1.0.0",
+  "description": "Caderneta Viva - Calendário vacinal por idade e painel de cobertura vacinal (React + Leaflet + Supabase)",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "preview": "npm --prefix client run preview",
+    "lint": "node --test client/src/utils/*.test.js",
+    "test": "node --test client/src/utils/*.test.js"
+  }
+}

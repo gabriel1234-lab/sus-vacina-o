@@ -1,0 +1,5 @@
+{
+  "name": "Caderneta Viva",
+  "description": "Calendário vacinal por idade e painel de cobertura vacinal municipal (React + Leaflet)",
+  "requestFramePermissions": []
+}
